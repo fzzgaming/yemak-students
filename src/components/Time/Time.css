@@ -1,0 +1,192 @@
+.timeModal {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  z-index: 8748378383478385000;
+  background-color: rgba(13, 13, 13, 0.8784313725);
+  -webkit-backdrop-filter: blur(6px);
+          backdrop-filter: blur(6px);
+  top: 0;
+  left: 0;
+}
+.timeModal .content {
+  width: 100%;
+  max-width: 736px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 20px;
+  padding: 0;
+}
+.timeModal .content .head {
+  width: 100% !important;
+  min-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 19px 20px 18px 20px;
+  border-bottom: 1px solid #F0F0F0;
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 100%;
+  color: #12282F;
+  margin-bottom: 16px;
+}
+.timeModal .content .main {
+  padding: 16px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 16px;
+  align-items: flex-end;
+}
+.timeModal .content .main .selectors {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.timeModal .content .main .selectors .day {
+  width: 100%;
+  max-width: 343px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+}
+.timeModal .content .main .selectors .day .selection {
+  width: 100%;
+  background-color: #F7F7F7;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding: 10px;
+}
+.timeModal .content .main .selectors .day .selection .value {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0;
+  letter-spacing: 100%;
+  color: #12282F;
+}
+.timeModal .content .main .selectors .day .selection .values {
+  position: absolute;
+  top: 52px;
+  left: 0;
+  background-color: white;
+  box-shadow: 0px 6px 20px 0px rgba(18, 40, 47, 0.2);
+  border: 1px solid #F0F0F0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+}
+.timeModal .content .main .selectors .day .selection .values .option {
+  width: 100%;
+  padding: 10px 16px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 130%;
+  color: #12282F;
+  justify-content: space-between;
+}
+.timeModal .content .main .selectors .day .selection .values .option:nth-child(1) {
+  border-bottom: 1px solid #F7F7F7;
+}
+.timeModal .content .main .selectors .time {
+  width: 100%;
+  max-width: 343px;
+  display: flex;
+  flex-direction: column;
+  row-gap: 8px;
+}
+.timeModal .content .main .selectors .time .selection {
+  width: 100%;
+  background-color: #F7F7F7;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  padding: 10px;
+}
+.timeModal .content .main .selectors .time .selection .value {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0;
+  letter-spacing: 100%;
+  color: #12282F;
+}
+.timeModal .content .main .selectors .time .selection .values {
+  position: absolute;
+  top: 52px;
+  left: 0;
+  background-color: white;
+  box-shadow: 0px 6px 20px 0px rgba(18, 40, 47, 0.2);
+  border: 1px solid #F0F0F0;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: 12px;
+}
+.timeModal .content .main .selectors .time .selection .values .option {
+  width: 100%;
+  padding: 10px 16px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  font-weight: 700;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 130%;
+  color: #12282F;
+  justify-content: space-between;
+}
+.timeModal .content .main .selectors .time .selection .values .option:nth-child(1) {
+  border-bottom: 1px solid #F7F7F7;
+}
+@media (max-width: 730px) {
+  .timeModal .content .main .selectors {
+    flex-direction: column;
+    row-gap: 16px;
+  }
+}
+.timeModal .content .main button {
+  width: 100%;
+  max-width: 200px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 20px;
+  font-size: 15px;
+  background-color: #EDC843;
+  color: #12282F;
+}
+.timeModal .content .main button:disabled {
+  background-color: #F7F7F7;
+  color: #B0B7BA;
+}
+
+@media (max-width: 730px) {
+  .timeModal .content {
+    max-width: 344px;
+  }
+}/*# sourceMappingURL=Time.css.map */

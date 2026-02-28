@@ -1,0 +1,17 @@
+.loadingModal {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99999999999;
+  gap: 10px;
+  background-color: #F7F7F7;
+}
+.loadingModal .text {
+  font-size: 32px;
+  color: #12282F;
+}/*# sourceMappingURL=LoadingModal.css.map */

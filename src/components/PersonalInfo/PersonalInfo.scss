@@ -1,0 +1,344 @@
+.personalInfoModal {
+    width: 100%;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #0D0D0DE0;
+    backdrop-filter: blur(6px);
+    z-index: 9999999999999996756;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .content {
+        width: 100%;
+        max-width: 528px;
+        display: flex;
+        flex-direction: column;
+        background-color: white;
+        border-radius: 20px;
+        border: 0.92px solid #F0F0F0;
+
+        .head1 {
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 19px 20px 18px 20px;
+            border-bottom: 1px solid #F0F0F0;
+            font-weight: 700;
+            font-size: 20px;
+            letter-spacing: 0;
+            line-height: 100%;
+            color: #12282F;
+        }
+
+        .main {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+
+            .image {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                border: 1px solid #F0F0F0;
+                border-radius: 100%;
+                margin-bottom: 12px;
+
+                svg {
+                    width: 80px;
+                    height: 80px;
+                }
+            }
+
+            .deleteImg {
+                font-weight: 400;
+                letter-spacing: 0;
+                line-height: 100%;
+                font-size: 14px;
+                color: #FF5A5A;
+                margin-bottom: 16px;
+            }
+
+            span {
+                font-weight: 400;
+                letter-spacing: 0;
+                line-height: 100%;
+                font-size: 14px;
+                color: #5A696E;
+                margin-bottom: 8px;
+                align-self: flex-start;
+            }
+
+            .fullNameInput {
+                width: 100%;
+                height: 44px;
+                padding: 13px 16px 12px 16px;
+                background-color: #F7F7F7;
+                border-radius: 8px;
+                caret-color: #EDC843;
+                transition: 0s;
+                font-weight: 600;
+                letter-spacing: 0;
+                line-height: 100%;
+                font-size: 15px;
+                color: #12282F;
+                margin-bottom: 16px;
+
+                &:focus {
+                    outline: 1px solid #EDC843;
+                }
+            }
+
+            .dateAndNumber {
+                width: 100%;
+                display: flex;
+                justify-content: space-between;
+                column-gap: 16px;
+                align-items: center;
+                margin-bottom: 16px;
+
+                .date {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    width: 100%;
+
+                    .dateInput {
+                        display: flex;
+                        border-radius: 8px;
+                        position: relative;
+                        width: 100%;
+
+                        input[type="date"] {
+                            appearance: none;
+                            background-color: #F7F7F7;
+                            border-radius: 8px;
+                            width: 100%;
+                            caret-color: #EDC843;
+                            padding: 13px 16px 12px 16px;
+                            font-weight: 600;
+                            letter-spacing: 0;
+                            color: #12282F;
+                            height: 44px;
+                            line-height: 100%;
+                            font-size: 15px;
+                            transition: 0s;
+
+                            &:focus {
+                                outline: 1px solid #EDC843;
+                            }
+                        }
+
+                        input[type="date"]::-webkit-calendar-picker-indicator {
+                            display: none;
+                        }
+
+                        svg {
+                            position: absolute;
+                            top: 12px;
+                            right: 12px;
+                        }
+                    }
+                }
+
+                .number {
+                    display: flex;
+                    flex-direction: column;
+                    align-items: flex-start;
+                    width: 100%;
+
+                    input {
+                        background-color: #F7F7F7;
+                        border-radius: 8px;
+                        width: 100%;
+                        height: 44px;
+                        padding: 13px 16px 12px 16px;
+                        font-weight: 600;
+                        letter-spacing: 0;
+                        color: #12282F;
+                        line-height: 100%;
+                        font-size: 15px;
+                        transition: 0s;
+                    }
+                }
+            }
+
+            .genders {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 20px;
+                width: 100%;
+                margin-bottom: 24px;
+
+                .custom-checkbox {
+                    position: relative;
+                    width: 100%;
+
+                    input[type="checkbox"] {
+                        display: none;
+                    }
+
+                    label {
+                        display: flex;
+                        height: 44px;
+                        gap: 10px;
+                        padding-top: 12px;
+                        padding-bottom: 12px;
+                        padding-left: 12px;
+                        border: 1px solid #F0F0F0;
+                        border-radius: 8px;
+                        width: 100%;
+                        cursor: pointer;
+                        transition: 0s;
+
+                        .dot {
+                            width: 16.67px;
+                            height: 16.67px;
+                            border-radius: 100%;
+                            border: 1px solid #F0F0F0;
+                            display: flex;
+                            transition: 0s;
+                            align-items: center;
+                            justify-content: center;
+
+                            .dotIn {
+                                border-radius: 100%;
+                                display: flex;
+                                align-items: center;
+                                border-radius: 100%;
+                                justify-content: center;
+                            }
+                        }
+
+                        .label-content {
+                            font-size: 15px;
+                            font-weight: 600;
+                            letter-spacing: 0;
+                            line-height: 100%;
+                            color: #12282F;
+                        }
+
+                        &.checked {
+                            border: 1px solid #15CC69;
+
+                            .dot {
+                                border: 4.17px solid #15CC69;
+
+                                .dotIn {
+                                    background-color: #15CC69;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+
+            .buttons {
+                display: flex;
+                width: 100%;
+                justify-content: space-between;
+                column-gap: 16px;
+
+                .save {
+                    width: 100%;
+                    background-color: #EDC843;
+                    height: 44px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    border-radius: 10px;
+                    color: #12282F;
+                    letter-spacing: 0;
+                    line-height: 130%;
+                    font-size: 15px;
+                    font-weight: 600;
+                }
+
+                .two {
+                    display: flex;
+                    align-items: center;
+                    justify-content: space-between;
+                    width: 100%;
+                    column-gap: 16px;
+
+                    .delete {
+                        width: 44px;
+                        height: 44px;
+                        padding: 10px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        border-radius: 10px;
+                        background-color: #FFEFEF;
+                    }
+
+                    .bekor {
+                        width: 100%;
+                        height: 44px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        background-color: #F0F0F0;
+                        border: 1px solid #B0B7BA33;
+                        border-radius: 10px;
+                        color: #12282F;
+                        letter-spacing: 0;
+                        line-height: 130%;
+                        font-size: 15px;
+                        font-weight: 600;
+                    }
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 530px) {
+    .personalInfoModal {
+        .content {
+            .buttons {
+                flex-direction: column;
+                row-gap: 24px;
+                .two {
+                    column-gap: 16px;
+                    .delete {
+                        width: 100% !important;
+                    }
+
+                    .bekor {
+                        width: 100% !important;
+                        min-width: unset;
+                        max-width: unset;
+                    }
+                }
+            }
+        }
+    }
+}
+@media (max-width: 450px) {
+    .personalInfoModal {
+        .content {
+            max-height: 377px;
+            overflow-y: auto;
+
+            &::-webkit-scrollbar {
+                display: none;
+            }
+        }
+    }
+}
+@media (max-width: 407px) {
+    .personalInfoModal {
+        .content {
+            .dateAndNumber {
+                flex-direction: column;
+                row-gap: 16px;
+            }
+        }
+    }
+}

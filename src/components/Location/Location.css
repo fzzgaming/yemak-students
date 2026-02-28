@@ -1,0 +1,95 @@
+.locationModal {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: fixed;
+  z-index: 8748378383478385000;
+  background-color: rgba(13, 13, 13, 0.8784313725);
+  -webkit-backdrop-filter: blur(6px);
+          backdrop-filter: blur(6px);
+  top: 0;
+  left: 0;
+}
+.locationModal .content {
+  background-color: white;
+  border-radius: 20px;
+  border: 0.92px solid #F0F0F0;
+  width: 100%;
+  max-width: 712px;
+  display: flex;
+  flex-direction: column;
+}
+.locationModal .content .head {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 19px 20px 18px 20px;
+  border-bottom: 1px solid #F0F0F0;
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 0;
+  margin: 0;
+  line-height: 100%;
+  color: #12282F;
+}
+.locationModal .content .main {
+  padding: 16px 20px 20px 20px;
+  display: flex;
+  flex-direction: column;
+}
+.locationModal .content .main form {
+  display: flex;
+  flex-direction: column;
+}
+.locationModal .content .main form span {
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 100%;
+  color: #5A696E;
+  margin-bottom: 8px;
+}
+.locationModal .content .main form input {
+  width: 100%;
+  background-color: #F7F7F7;
+  padding: 13px 16px 12px 16px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 100%;
+  color: #12282F;
+  margin-bottom: 16px;
+}
+.locationModal .content .main form button {
+  width: 100%;
+  max-width: 200px;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  align-self: flex-end;
+  background-color: #EDC843;
+  color: #12282F;
+  font-weight: 600;
+  font-size: 15px;
+  line-height: 20px;
+  letter-spacing: 0;
+  border-radius: 10px;
+}
+.locationModal .content .main form button:disabled {
+  background-color: #EAEAEA;
+  color: #B0B7BA;
+}
+@media (max-width: 480px) {
+  .locationModal .content {
+    max-height: 340px;
+    overflow-y: auto;
+  }
+  .locationModal .content::-webkit-scrollbar {
+    display: none;
+  }
+}/*# sourceMappingURL=Location.css.map */

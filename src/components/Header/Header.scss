@@ -1,0 +1,266 @@
+.header {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    border-top: 1px solid #F0F0F0;
+    background-color: white;
+    position: fixed;
+    z-index: 999;
+    top: 0;
+    left: 0;
+    padding-left: 12px;
+    padding-right: 12px;
+
+    header {
+        width: 100%;
+        max-width: 1080px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-top: 17.5px;
+        padding-bottom: 17.5px;
+
+        .logoAndSearch {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            width: 100%;
+            max-width: 586px;
+
+            .search {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                width: 100%;
+                max-width: 429px;
+                background-color: #F7F7F7;
+                padding-left: 10px;
+                border-radius: 10px;
+                overflow: hidden;
+
+                span {
+                    text-align: start;
+                    padding-left: 8px;
+                    width: 100%;
+                    font-weight: 600;
+                    font-size: 14px;
+                    letter-spacing: 0;
+                    line-height: 100%;
+                    color: #B0B7BA;
+                }
+
+                .izlash {
+                    background-color: #EDC843;
+                    padding: 11px 31px 10px 33px;
+                    font-size: 15px;
+                    font-weight: 600;
+                    line-height: 130%;
+                    letter-spacing: 0;
+                    color: white;
+                }
+            }
+
+            .search:hover {
+                .izlash {
+                    background-color: #fadf7f;
+                }
+            }
+        }
+
+        .kirishMedia {
+            padding: 9px 30px;
+            border-radius: 10px;
+            background-color: #15CC69;
+            color: white;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+            font-weight: 600;
+            display: none;
+            font-size: 15px;
+            line-height: 130%;
+            letter-spacing: 0;
+        }
+
+        .kirishMedia:hover {
+            background-color: #71f3ad;
+        }
+
+        .sections {
+            display: flex;
+            width: 100%;
+            max-width: 375px;
+            align-items: center;
+            justify-content: space-between;
+
+            .kirish {
+                padding: 9px 44px;
+                border-radius: 10px;
+                background-color: #15CC69;
+                color: white;
+                display: flex;
+                align-items: center;
+                gap: 5px;
+                font-weight: 600;
+                font-size: 15px;
+                line-height: 130%;
+                letter-spacing: 0;
+            }
+
+            .kirish:hover {
+                background-color: #71f3ad;
+            }
+
+            .profileContent {
+                position: relative;
+                .profile {
+                    display: flex;
+                    column-gap: 8px;
+                    align-items: center;
+                    justify-content: center;
+                    cursor: pointer;
+
+                    .img {
+                        border: 1px solid #F0F0F0;
+                        border-radius: 100%;
+                        width: 40px;
+                        height: 40px;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                    }
+
+                    .about {
+                        width: 120px;
+                        height: 40px;
+                        border-radius: 10px;
+                        justify-content: center;
+                        display: flex;
+                        flex-direction: column;
+                        row-gap: 2px;
+                        align-items: center;
+                        &:hover{
+                            background-color: rgb(158, 158, 158);
+                        }
+                        .name {
+                            font-size: 14px;
+                            font-weight: 600;
+                            letter-spacing: 0;
+                            line-height: 100%;
+                            color: #12282F;
+                        }
+
+                        .phoneNumber {
+                            font-size: 12px;
+                            font-weight: 600;
+                            letter-spacing: 0;
+                            line-height: 100%;
+                            color: #5A696E;
+                        }
+                    }
+                }
+            }
+        }
+
+        .menuDropdown {
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            row-gap: 16px;
+            align-items: flex-end;
+            display: none;
+
+            .menu {
+                display: flex;
+                align-items: center;
+            }
+
+            .dropdown {
+                position: absolute;
+                border: 1px solid #F0F0F0;
+                box-shadow: 0px 6px 20px 0px #12282F0F;
+                top: 57px;
+                width: 180px;
+                background-color: #FFFFFF;
+                border-radius: 16px;
+                padding: 16px;
+                display: flex;
+                flex-direction: column;
+
+                li {
+                    width: 100%;
+                    display: flex;
+                    align-items: center;
+                    gap: 4px;
+                    font-weight: 600;
+                    letter-spacing: 0;
+                    line-height: 130%;
+                    padding-top: 8px;
+                    font-size: 14px;
+                    color: #12282F;
+                    cursor: pointer;
+                    padding-bottom: 8px;
+                    border-bottom: 1px solid #F0F0F0;
+                    img,
+                    svg {
+                        width: 25px;
+                        height: 25px;
+                    }
+                }
+                li:hover {
+                    background-color: #6e6e6e;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 990px) {
+    .header {
+        header {
+            flex-direction: row;
+            gap: 0;
+
+            .logoAndSearch {
+                max-width: calc(max-content + 125px);
+                padding-left: 12px;
+
+                .search {
+                    display: none;
+                }
+            }
+
+            .sections {
+                display: none;
+            }
+
+            .kirishMedia {
+                display: flex;
+            }
+
+            .menuDropdown {
+                display: flex !important;
+            }
+        }
+    }
+}
+.justen {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        width: 100px;
+        height: 40px;
+        align-items: center;
+        border-radius: 10px;
+        &:hover{
+            background-color: rgb(190, 190, 190);
+        }
+        span {
+            font-size: 12px;
+            font-weight: 400;
+            line-height: 100%;
+            letter-spacing: 0;
+            color: #5A696E;
+            text-transform: capitalize;
+        }
+    }

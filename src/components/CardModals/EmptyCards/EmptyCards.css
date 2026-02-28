@@ -1,0 +1,74 @@
+.emptyCardsModal {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(13, 13, 13, 0.8784313725);
+  -webkit-backdrop-filter: blur(6px);
+          backdrop-filter: blur(6px);
+  z-index: 9999999999999992000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.emptyCardsModal .content {
+  width: 344px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 20px;
+  background-color: white;
+  box-shadow: 0px 6px 20px 0px rgba(18, 40, 47, 0.0588235294);
+  position: relative;
+}
+.emptyCardsModal .content .close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+}
+.emptyCardsModal .content .img {
+  background-color: #15CC69;
+  width: 72px;
+  height: 72px;
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 4px;
+  margin-bottom: 16px;
+}
+.emptyCardsModal .content .title {
+  text-align: center;
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 100%;
+  color: #12282F;
+  margin-bottom: 8px;
+}
+.emptyCardsModal .content p {
+  text-align: center;
+  font-weight: 600;
+  font-size: 14px;
+  line-height: 130%;
+  letter-spacing: 0;
+  color: #5A696E;
+  margin-bottom: 24px;
+}
+.emptyCardsModal .content .add {
+  width: 100%;
+  background-color: #EDC843;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 15px;
+  letter-spacing: 0;
+  line-height: 20px;
+  padding-top: 13px;
+  padding-bottom: 11px;
+  color: #12282F;
+}/*# sourceMappingURL=EmptyCards.css.map */

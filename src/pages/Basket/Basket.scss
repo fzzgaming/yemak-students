@@ -1,0 +1,123 @@
+.basketPage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0;
+    main {
+        width: 100%;
+        max-width: 1080px;
+        margin-top: 96px;
+        display: flex;
+        flex-direction: column;
+        .way {
+            display: flex;
+            align-items: center;
+            width: max-content;
+            justify-content: center;
+            column-gap: 8px;
+            margin: 0;
+            margin-bottom: 32px;
+            .home {
+                display: flex;
+                align-items: center;
+                column-gap: 2px;
+                font-weight: 400;
+                font-size: 13px;
+                letter-spacing: 0;
+                color: #12282F;
+                line-height: 100%;
+            }
+            span {
+                font-weight: 400;
+                font-size: 13px;
+                letter-spacing: 0;
+                line-height: 100%;
+            }
+        }
+        .head {
+            font-weight: 700;
+            font-size: 32px;
+            letter-spacing: 0;
+            line-height: 130%;
+            color: #12282F;
+            width: 100%;
+            max-width: 712px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 16px;
+            .clear {
+                display: flex;
+                align-items: center;
+                justify-content: center;font-weight: 600;
+                font-size: 14px;
+                letter-spacing: 0;
+                line-height: 20px;
+                color: #5A696E;
+                column-gap: 6px;
+            }
+        }
+        .all {
+            display: flex;
+            width: 100%;
+            max-width: 1080px;
+            justify-content: space-between;
+            .restaurantAndProducts {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+                max-width: 712px;
+                row-gap: 16px;
+                .restaurantContent {
+                    width: 100%;
+                    background-color: white;
+                    display: flex;
+                    border-radius: 12px;
+                    padding: 8px 12px;
+                    align-items: center;
+                    column-gap: 11px;
+                    img {
+                        border: 0.46px solid #E1E1E1;
+                        border-radius: 8px;
+                    }
+                    .aboutRestaurant {
+                        display: flex;
+                        flex-direction: column;
+                        span {
+                            font-weight: 600;
+                            font-size: 12px;
+                            line-height: 20px;
+                            letter-spacing: 0;
+                            color: #5A696E;
+                        }
+                        .name {
+                            font-weight: 700;
+                            font-size: 16px;
+                            letter-spacing: 0;
+                            line-height: 18.35px;
+                            color: #12282F;
+                        }
+                    }
+                }
+                .products {
+                    display: flex;
+                    flex-direction: column;
+                    row-gap: 16px;
+                }
+            }
+        }
+    }
+    @media (max-width: 1068px) {
+        main {
+            align-items: center;
+            .all {
+                flex-direction: column;
+                align-items: center;
+                row-gap: 16px;
+                .order {
+                    max-width: 712px;
+                }
+            }
+        }
+    }
+}

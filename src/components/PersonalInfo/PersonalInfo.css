@@ -1,0 +1,306 @@
+.personalInfoModal {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  background: rgba(13, 13, 13, 0.8784313725);
+  -webkit-backdrop-filter: blur(6px);
+          backdrop-filter: blur(6px);
+  z-index: 9999999999999996000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.personalInfoModal .content {
+  width: 100%;
+  max-width: 528px;
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  border-radius: 20px;
+  border: 0.92px solid #F0F0F0;
+}
+.personalInfoModal .content .head1 {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 19px 20px 18px 20px;
+  border-bottom: 1px solid #F0F0F0;
+  font-weight: 700;
+  font-size: 20px;
+  letter-spacing: 0;
+  line-height: 100%;
+  color: #12282F;
+}
+.personalInfoModal .content .main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+}
+.personalInfoModal .content .main .image {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #F0F0F0;
+  border-radius: 100%;
+  margin-bottom: 12px;
+}
+.personalInfoModal .content .main .image svg {
+  width: 80px;
+  height: 80px;
+}
+.personalInfoModal .content .main .deleteImg {
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 100%;
+  font-size: 14px;
+  color: #FF5A5A;
+  margin-bottom: 16px;
+}
+.personalInfoModal .content .main span {
+  font-weight: 400;
+  letter-spacing: 0;
+  line-height: 100%;
+  font-size: 14px;
+  color: #5A696E;
+  margin-bottom: 8px;
+  align-self: flex-start;
+}
+.personalInfoModal .content .main .fullNameInput {
+  width: 100%;
+  height: 44px;
+  padding: 13px 16px 12px 16px;
+  background-color: #F7F7F7;
+  border-radius: 8px;
+  caret-color: #EDC843;
+  transition: 0s;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 100%;
+  font-size: 15px;
+  color: #12282F;
+  margin-bottom: 16px;
+}
+.personalInfoModal .content .main .fullNameInput:focus {
+  outline: 1px solid #EDC843;
+}
+.personalInfoModal .content .main .dateAndNumber {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  -moz-column-gap: 16px;
+       column-gap: 16px;
+  align-items: center;
+  margin-bottom: 16px;
+}
+.personalInfoModal .content .main .dateAndNumber .date {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+.personalInfoModal .content .main .dateAndNumber .date .dateInput {
+  display: flex;
+  border-radius: 8px;
+  position: relative;
+  width: 100%;
+}
+.personalInfoModal .content .main .dateAndNumber .date .dateInput input[type=date] {
+  -webkit-appearance: none;
+     -moz-appearance: none;
+          appearance: none;
+  background-color: #F7F7F7;
+  border-radius: 8px;
+  width: 100%;
+  caret-color: #EDC843;
+  padding: 13px 16px 12px 16px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: #12282F;
+  height: 44px;
+  line-height: 100%;
+  font-size: 15px;
+  transition: 0s;
+}
+.personalInfoModal .content .main .dateAndNumber .date .dateInput input[type=date]:focus {
+  outline: 1px solid #EDC843;
+}
+.personalInfoModal .content .main .dateAndNumber .date .dateInput input[type=date]::-webkit-calendar-picker-indicator {
+  display: none;
+}
+.personalInfoModal .content .main .dateAndNumber .date .dateInput svg {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+.personalInfoModal .content .main .dateAndNumber .number {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+}
+.personalInfoModal .content .main .dateAndNumber .number input {
+  background-color: #F7F7F7;
+  border-radius: 8px;
+  width: 100%;
+  height: 44px;
+  padding: 13px 16px 12px 16px;
+  font-weight: 600;
+  letter-spacing: 0;
+  color: #12282F;
+  line-height: 100%;
+  font-size: 15px;
+  transition: 0s;
+}
+.personalInfoModal .content .main .genders {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  width: 100%;
+  margin-bottom: 24px;
+}
+.personalInfoModal .content .main .genders .custom-checkbox {
+  position: relative;
+  width: 100%;
+}
+.personalInfoModal .content .main .genders .custom-checkbox input[type=checkbox] {
+  display: none;
+}
+.personalInfoModal .content .main .genders .custom-checkbox label {
+  display: flex;
+  height: 44px;
+  gap: 10px;
+  padding-top: 12px;
+  padding-bottom: 12px;
+  padding-left: 12px;
+  border: 1px solid #F0F0F0;
+  border-radius: 8px;
+  width: 100%;
+  cursor: pointer;
+  transition: 0s;
+}
+.personalInfoModal .content .main .genders .custom-checkbox label .dot {
+  width: 16.67px;
+  height: 16.67px;
+  border-radius: 100%;
+  border: 1px solid #F0F0F0;
+  display: flex;
+  transition: 0s;
+  align-items: center;
+  justify-content: center;
+}
+.personalInfoModal .content .main .genders .custom-checkbox label .dot .dotIn {
+  border-radius: 100%;
+  display: flex;
+  align-items: center;
+  border-radius: 100%;
+  justify-content: center;
+}
+.personalInfoModal .content .main .genders .custom-checkbox label .label-content {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 100%;
+  color: #12282F;
+}
+.personalInfoModal .content .main .genders .custom-checkbox label.checked {
+  border: 1px solid #15CC69;
+}
+.personalInfoModal .content .main .genders .custom-checkbox label.checked .dot {
+  border: 4.17px solid #15CC69;
+}
+.personalInfoModal .content .main .genders .custom-checkbox label.checked .dot .dotIn {
+  background-color: #15CC69;
+}
+.personalInfoModal .content .main .buttons {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  -moz-column-gap: 16px;
+       column-gap: 16px;
+}
+.personalInfoModal .content .main .buttons .save {
+  width: 100%;
+  background-color: #EDC843;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  color: #12282F;
+  letter-spacing: 0;
+  line-height: 130%;
+  font-size: 15px;
+  font-weight: 600;
+}
+.personalInfoModal .content .main .buttons .two {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  -moz-column-gap: 16px;
+       column-gap: 16px;
+}
+.personalInfoModal .content .main .buttons .two .delete {
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  background-color: #FFEFEF;
+}
+.personalInfoModal .content .main .buttons .two .bekor {
+  width: 100%;
+  height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #F0F0F0;
+  border: 1px solid rgba(176, 183, 186, 0.2);
+  border-radius: 10px;
+  color: #12282F;
+  letter-spacing: 0;
+  line-height: 130%;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+@media (max-width: 530px) {
+  .personalInfoModal .content .buttons {
+    flex-direction: column;
+    row-gap: 24px;
+  }
+  .personalInfoModal .content .buttons .two {
+    -moz-column-gap: 16px;
+         column-gap: 16px;
+  }
+  .personalInfoModal .content .buttons .two .delete {
+    width: 100% !important;
+  }
+  .personalInfoModal .content .buttons .two .bekor {
+    width: 100% !important;
+    min-width: unset;
+    max-width: unset;
+  }
+}
+@media (max-width: 450px) {
+  .personalInfoModal .content {
+    max-height: 377px;
+    overflow-y: auto;
+  }
+  .personalInfoModal .content::-webkit-scrollbar {
+    display: none;
+  }
+}
+@media (max-width: 407px) {
+  .personalInfoModal .content .dateAndNumber {
+    flex-direction: column;
+    row-gap: 16px;
+  }
+}/*# sourceMappingURL=PersonalInfo.css.map */

@@ -1,0 +1,165 @@
+.productModal {
+  width: 100%;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(13, 13, 13, 0.8784313725);
+  -webkit-backdrop-filter: blur(6px);
+          backdrop-filter: blur(6px);
+  z-index: 100000000000000000000000;
+}
+.productModal .content {
+  background-color: white;
+  border-radius: 20px;
+  display: flex;
+  width: 100%;
+  max-width: 330px;
+  flex-direction: column;
+  align-items: center;
+  padding-bottom: 20px;
+}
+.productModal .content .description {
+  margin-left: 20px;
+}
+.productModal .content .image {
+  border-radius: 20px;
+  position: relative;
+  width: 100%;
+  height: 250px;
+  display: flex;
+}
+.productModal .content .image img {
+  -o-object-fit: cover;
+     object-fit: cover;
+  width: 100%;
+  border-radius: 20px;
+}
+.productModal .content .image .close {
+  width: 30px;
+  height: 30px;
+  position: absolute;
+  top: 16px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+}
+.productModal .content .image .close:hover {
+  background-color: rgba(173, 173, 173, 0.5607843137);
+}
+.productModal .content .name {
+  font-weight: 700;
+  letter-spacing: 0;
+  line-height: 100%;
+  font-size: 20px;
+  color: #12282F;
+  margin-top: 17px;
+  width: 100%;
+  padding-left: 20px;
+}
+.productModal .content .counter-part {
+  width: 100%;
+  max-width: 290px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px;
+  background-color: white;
+  box-shadow: 0px 6px 20px 0px rgba(18, 40, 47, 0.0588235294);
+  margin-top: 20px;
+}
+.productModal .content .counter-part .about {
+  display: flex;
+  flex-direction: column;
+  row-gap: 4px;
+}
+.productModal .content .counter-part .about .miqdor {
+  font-size: 16px;
+  line-height: 140%;
+  letter-spacing: 0;
+  font-weight: 700;
+  color: #12282F;
+}
+.productModal .content .counter-part .about .howMuch {
+  display: flex;
+  align-items: center;
+  -moz-column-gap: 7px;
+       column-gap: 7px;
+  font-weight: 400;
+  font-size: 14px;
+  letter-spacing: 0;
+  line-height: 130%;
+  color: #5A696E;
+}
+.productModal .content .counter-part .about .howMuch span {
+  font-size: 14 px;
+  letter-spacing: 0;
+  line-height: 130%;
+  font-weight: 600;
+  color: #12282F;
+}
+.productModal .content .counter-part .counter {
+  display: flex;
+  align-items: center;
+  -moz-column-gap: 10px;
+       column-gap: 10px;
+}
+.productModal .content .counter-part .counter button {
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  border: 1px solid #B0B7BA;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.productModal .content .counter-part .counter .plus {
+  border: 1px solid #EDC843;
+}
+.productModal .content .counter-part .counter .plus:hover {
+  border: 1px solid #15CC69;
+}
+.productModal .content .counter-part .counter .minus:hover {
+  border: 1px solid #15CC69;
+}
+.productModal .content .counter-part .counter .count {
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 16px;
+  line-height: 20px;
+  letter-spacing: 0;
+  font-weight: 700;
+  color: #12282F;
+  background-color: #F7F7F7;
+  border-radius: 8px;
+}
+.productModal .content .add {
+  background-color: #EDC843;
+  width: 100%;
+  max-width: 290px;
+  border-radius: 10px;
+  padding-top: 13px;
+  padding-bottom: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 20px;
+  color: #12282F;
+  margin-top: 16px;
+}
+.productModal .content .add:hover {
+  background-color: #f5db80;
+}/*# sourceMappingURL=ProductModal.css.map */
